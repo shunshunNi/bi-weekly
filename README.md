@@ -1,6 +1,6 @@
 # bi-weekly
 
-Biweekly schedules for Ruby.
+Biweekly schedules for Ruby, literally.
 
 ## Install from source
 
@@ -32,7 +32,7 @@ Every other week is counted from Monday, 1970-01-05.
 
 ## With job schedulers
 
-bi-weekly has no dependencies. A schedule converts to a cron string with `to_s` or `to_str`, which schedulers parsing cron with [Fugit](https://github.com/floraison/fugit#the-modulo-extension), such as Solid Queue, sidekiq-cron and GoodJob, understand.
+bi-weekly has no dependencies. `to_s` and `to_str` return a cron string such as `0 9 * * mon%2`. Solid Queue, sidekiq-cron and GoodJob parse cron with [Fugit](https://github.com/floraison/fugit#the-modulo-extension), so they accept this string.
 
 ```yaml
 # config/recurring.yml (Solid Queue)

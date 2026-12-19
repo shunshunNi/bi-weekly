@@ -1,5 +1,8 @@
 # bi-weekly
 
+[![Gem Version](https://img.shields.io/gem/v/bi-weekly)](https://rubygems.org/gems/bi-weekly)
+[![License](https://img.shields.io/github/license/shunshunNi/bi-weekly)](LICENSE)
+
 Biweekly schedules for Ruby, literally.
 
 ## Install from source

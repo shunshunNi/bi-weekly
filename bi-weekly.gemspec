@@ -1,6 +1,6 @@
 Gem::Specification.new do |spec|
   spec.name = "bi-weekly"
-  spec.version = "0.1.0"
+  spec.version = "0.1.1"
   spec.authors = ["nisshy"]
   spec.summary = "Biweekly schedules for Ruby, literally."
   spec.homepage = "https://github.com/shunshunNi/bi-weekly"

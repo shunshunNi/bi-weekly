@@ -6,7 +6,7 @@ Biweekly schedules for Ruby, literally.
 
 ```sh
 gem build bi-weekly.gemspec
-gem install ./bi-weekly-0.1.0.gem
+gem install ./bi-weekly-0.1.1.gem
 ```
 
 ## Ruby
